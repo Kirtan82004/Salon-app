@@ -1,53 +1,173 @@
-/* Footer.module.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap');
+
 .footer {
-    background-color: #D14D72;
-    color: white;
-    padding: 20px;
-    text-align: center;
-    margin-bottom: 20px;
-  }
-  
-  .logoContainer {
-    margin-bottom: 10px;
-  }
-  
-  .logo {
-    height: 50px;
-  }
-  
-  .navList {
-    list-style: none;
-    padding: 0;
-    margin: 0;
+    background: #ead2d2;
+    border-top: 1px solid #dfc0c2;
+    padding: 40px 5% 20px;
+    color: #49343a;
+}
+
+.footerContainer {
+    max-width: 1250px;
+    margin: auto;
+
     display: flex;
-    justify-content: center;
-  }
-  
-  .navList li {
-    margin: 0 15px;
-  }
-  
-  .navList a {
-    color: white;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Brand */
+
+.logoContainer {
     text-decoration: none;
-  }
-  
-  .navList a:hover {
-    text-decoration: underline;
-  }
-  
-  .active {
-    font-weight: bold;
-  }
-  
-  .copyright {
-    margin-top: 10px;
+    color: inherit;
+    display: flex;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.brandName {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: #7f3f50;
+}
+
+.brandSubtitle {
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: #8e5966;
+    margin-top: 4px;
+}
+
+/* Navigation */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    font-family: "Poppins", sans-serif;
     font-size: 14px;
-  }
-  
-  @media (min-width:320px) and (max-width:880px) {
-    .logoContainer{
-      display: none;
+    font-weight: 500;
+    color: #49343a;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #7f3f50;
+}
+
+/* Social */
+
+.social a {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #dfbfc2;
+    color: #7f3f50;
+
+    transition: all 0.3s ease;
+}
+
+.social a:hover {
+    background: #7f3f50;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* Copyright */
+
+.bottom {
+    max-width: 1250px;
+    margin: 30px auto 0;
+    padding-top: 18px;
+
+    border-top: 1px solid #d6b4b7;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.bottom p {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    color: #6c4c53;
+    margin: 0;
+}
+
+/* Back to top */
+
+.backToTop {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    color: #7f3f50;
+    text-decoration: none;
+
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.backToTop:hover {
+    color: #59303a;
+    transform: translateY(-2px);
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 35px 6% 20px;
     }
-    
-  }
+
+    .footerContainer {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .navigation {
+        justify-content: center;
+        gap: 22px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .bottom p {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+}

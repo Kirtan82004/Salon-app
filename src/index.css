@@ -3,16 +3,3 @@
   padding: 0;
   box-sizing: border-box;
 }
-body{
-  
-  margin: 50px 50px;
-  height: 100%;
-  
-  background: #FEF2F4;
-}
-@media (max-width:600px) {
-  body{
-    margin: 30px;
-  }
-  
-}

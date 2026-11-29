@@ -1,87 +1,470 @@
+
 .maincontainer {
-    background-color: white;
-    padding: 50px 100px; /* Default padding for larger screens */
-    margin-bottom: -20px;
-    text-align: center;
-    height: 100vh; /* Consider changing this for smaller screens */
-    color: rgb(126, 9, 65);
+  width: 100%;
+  background: #fffaf8;
+  min-height: 100vh;
 }
 
-.card {
-    padding: 50px;
-    background-color: #f7f7f7;
-    text-align: left;
-    height: 500px; /* Fixed height can be changed */
-    width: 100%; /* Changed to 100% for responsiveness */
-    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
-                rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
-                rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+.bookingSection {
+  max-width: 1180px;
+  width: 100%;
+  margin: auto;
+  padding: 85px 25px 100px;
 }
 
-.select {
-    font-size: 18px;
-    padding: 10px;
-    margin: 0 30px;
-    width: 300px; /* Default width */
+/* INTRO */
+
+.pageIntro {
+  text-align: center;
+  margin-bottom: 55px;
 }
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #984e60;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.pageIntro h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 500;
+  color: #49343a;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.pageIntro h1 span {
+  color: #984e60;
+  font-style: italic;
+}
+
+.pageIntro > p {
+  color: #85747a;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 17px auto 0;
+  max-width: 520px;
+}
+
+/* MAIN LAYOUT */
+
+.bookingLayout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* FORM PANEL */
+
+.formPanel {
+  background: #ffffff;
+  padding: 42px;
+  border: 1px solid #f0e4e4;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(73, 52, 58, 0.05);
+}
+
+.formHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 35px;
+}
+
+.headerIcon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  background: #f7eaea;
+  color: #984e60;
+  border-radius: 14px;
+}
+
+.formHeader h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: #49343a;
+  margin: 0 0 6px;
+}
+
+.formHeader p {
+  font-size: 12px;
+  color: #97858b;
+  margin: 0;
+}
+
+/* FORM */
 
 .form {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
 }
 
-.service {
-    margin-bottom: 40px;
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
 }
+
+.formGroup label {
+  color: #49343a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  min-height: 55px;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  border: 1px solid #eadede;
+  border-radius: 11px;
+  background: #fffaf8;
+  color: #49343a;
+  outline: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.input:focus {
+  border-color: #b45d72;
+  box-shadow: 0 0 0 3px rgba(180, 93, 114, 0.08);
+}
+
+.input option {
+  color: #49343a;
+}
+
+.helperText {
+  color: #99888d;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* MESSAGE */
+
+.message {
+  padding: 13px 15px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.success {
+  color: #356b4b;
+  background: #eef8f0;
+  border: 1px solid #d5ebd9;
+}
+
+.error {
+  color: #a03e4d;
+  background: #fff0f1;
+  border: 1px solid #f1d5d9;
+}
+
+/* BUTTON */
 
 .submit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 11px;
+  background: #984e60;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit:hover:not(:disabled) {
+  background: #7f3e50;
+  transform: translateY(-2px);
+}
+
+.submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: #99888d;
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+  margin: 0;
+}
+
+.note svg {
+  flex-shrink: 0;
+  color: #b45d72;
+}
+
+/* VISUAL PANEL */
+
+.visualPanel {
+  position: relative;
+  min-height: 480px;
+  border-radius: 20px;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      145deg,
+      #d9b9b9 0%,
+      #c795a0 45%,
+      #984e60 100%
+    );
+}
+
+.visualContent {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 480px;
+  height: 100%;
+  padding: 35px;
+  box-sizing: border-box;
+  color: white;
+}
+
+/* Subtle decorative circles */
+
+.visualPanel::before {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  top: -100px;
+  right: -120px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+}
+
+.visualPanel::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  bottom: -100px;
+  left: -100px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.visualTop,
+.visualCenter,
+.visualBottom {
+  position: relative;
+  z-index: 1;
+}
+
+.visualTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50px;
+  font-size: 10px;
+  letter-spacing: 1.7px;
+  color: white;
+}
+
+.visualCenter {
+  text-align: center;
+  margin: auto 0;
+  padding: 50px 10px;
+}
+
+.decorativeLine {
+  display: block;
+  width: 45px;
+  height: 1px;
+  margin: 25px auto;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.visualCenter h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 4vw, 52px);
+  font-weight: 400;
+  line-height: 1.25;
+  color: #ffffff;
+  margin: 0;
+}
+
+.visualCenter p {
+  max-width: 280px;
+  margin: 20px auto 0;
+  font-size: 13px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.visualBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 20px;
+}
+
+.visualBottomItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: white;
+}
+
+.visualBottomItem svg {
+  flex-shrink: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .bookingSection {
+    padding: 70px 22px 80px;
+  }
+
+  .bookingLayout {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+    margin: auto;
+  }
+
+  .visualPanel {
+    min-height: 350px;
+  }
+
+  .visualContent {
+    min-height: 350px;
+  }
+
+  .visualCenter {
+    padding: 30px 10px;
+  }
+
+  .visualCenter h2 {
+    font-size: 43px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bookingSection {
+    padding: 55px 16px 60px;
+  }
+
+  .pageIntro {
+    margin-bottom: 35px;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.8px;
+  }
+
+  .pageIntro h1 {
+    font-size: 38px;
+  }
+
+  .pageIntro > p {
+    font-size: 12px;
+  }
+
+  .bookingLayout {
+    gap: 18px;
+  }
+
+  .formPanel {
+    padding: 25px 20px;
+    border-radius: 16px;
+  }
+
+  .formHeader {
+    gap: 13px;
+    margin-bottom: 28px;
+  }
+
+  .headerIcon {
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+  }
+
+  .formHeader h2 {
     font-size: 24px;
-    width: 150px;
-    margin-top: 100px;
-}
+  }
 
-/* Responsive styles for tablets and phones */
-@media only screen and (max-width: 768px) {
-    .maincontainer {
-        padding: 30px 50px; /* Reduced padding for smaller screens */
-        height: auto; /* Allow height to adjust */
-    }
+  .formHeader p {
+    font-size: 11px;
+  }
 
-    .card {
-        padding: 30px; /* Reduced padding for cards */
-        height: auto; /* Allow height to adjust */
-        margin: 0 10px; /* Add margin to avoid edges */
-    }
+  .form {
+    gap: 22px;
+  }
 
-    .select {
-        width: 80%; /* Wider for smaller screens */
-        margin: 10px auto; /* Centering */
-    }
+  .input {
+    min-height: 51px;
+    font-size: 12px;
+    padding: 12px;
+  }
 
-    .submit {
-        font-size: 20px; /* Smaller font size */
-        width: 120px; /* Adjusted width */
-        margin-top: 50px; /* Adjusted margin */
-    }
-}
+  .submit {
+    min-height: 53px;
+    font-size: 12px;
+  }
 
-@media only screen and (max-width: 480px) {
-    .maincontainer {
-        padding: 20px 30px; /* Further reduced padding */
-      
-    }
+  .visualPanel {
+    min-height: 320px;
+    border-radius: 16px;
+  }
 
-    .card {
-        padding: 20px; /* Further reduced padding */
-    }
+  .visualContent {
+    min-height: 320px;
+    padding: 23px;
+  }
 
-    .select {
-        width: 90%; /* Almost full width on small screens */
-    }
+  .visualTag {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
 
-    .submit {
-        font-size: 18px; /* Further reduced font size */
-        width: 100%; /* Full width for button */
-        margin-top: 30px; /* Reduced margin */
-    }
+  .visualCenter h2 {
+    font-size: 38px;
+  }
+
+  .visualCenter p {
+    font-size: 12px;
+  }
+
+  .visualBottomItem {
+    font-size: 10px;
+  }
 }
